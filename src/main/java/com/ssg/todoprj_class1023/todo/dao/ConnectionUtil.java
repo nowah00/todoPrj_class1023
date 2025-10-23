@@ -2,9 +2,7 @@ package com.ssg.todoprj_class1023.todo.dao;
 
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
-
 import java.sql.Connection;
-import java.sql.SQLException;
 
 public enum ConnectionUtil {
     INSTANCE; // Singleton pattern
